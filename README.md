@@ -71,11 +71,3 @@ The application bypasses traditional start-to-end distance formulas to prevent e
 * Implement local data persistence for saving session history.
 * Integrate interactive real-time velocity graphs.
 * Introduce adaptive accuracy settings to dynamically balance power draw against measurement precision.
-
----
-
-## 📝 Course Metadata
-* **Developer:** Yousef Ali Farouk Mousa
-* **Affiliation:** Faculty of Computers and Artificial Intelligence - Fayoum University (Level 3 Computer Science)
-* **Course:** Mobile Computing
-* **Project Date:** June 11, 2026
